@@ -1,2 +1,1 @@
-Welcome to the gcal-gcontacts-sync wiki!
-
+[Feature Ideas](https://github.com/clarkdever/gcal-gcontacts-sync/wiki/Feature-Ideas)
